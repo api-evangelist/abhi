@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Abhi is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by speedinvest, y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://abhi.com.pk
+Abhi is a fintech platform that redefines financial wellness for businesses and their employees. It offers earned wage access, payroll services, and a micro‑finance bank, serving millions of employees worldwide. The solution aims to improve financial health, provide salary advances, and integrate with corporate payroll systems, helping companies attract and retain talent while fostering employee financial stability.
+
+**Areas:** Fintech · Payroll · EarnedWageAccess · EmployeeBenefits · FinancialWellness
+
+## Abhi on APIs.io
+
+Everything profiled for Abhi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/abhi/](https://apis.io/providers/abhi/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Abhi Open API](https://apis.io/apis/abhi/abhi-open-api/) — Abhi Open API provides endpoints for employee management, payroll, and earned wage access.
+- [Abhi API](https://apis.io/apis/abhi/abhi-api/) — Abhi API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetUatOpenApiBanksResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-banks-response/)
+- [GetUatOpenApiBusinessResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-business-response/)
+- [GetUatOpenApiEmployeesResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-employees-response/)
+- [GetUatOpenApiOrganizationsResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-organizations-response/)
+- [GetUatOpenApiTransactionEmployeeBalanceResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-transaction-employee-balance-response/)
+- [GetUatOpenApiTransactionEmployeeHistoryResponse](https://apis.io/schemas/abhi/abhi-get-uat-open-api-transaction-employee-history-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Abhi Context](https://apis.io/jsonld/abhi/abhi-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Abhi API Rules](https://apis.io/rules/abhi/abhi-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Abhi Domain Security](https://apis.io/security/abhi/abhi-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://abhi.com.pk)
+- [Terms of service](https://abhi.com.pk/terms)
+- [Privacy policy](https://abhi.com.pk/privacy)
+
+## API Evangelist rating
+
+**Kin Score 34.0** — thin · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 55.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 21.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 12.7** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abhi/](https://apis.io/providers/abhi/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Abhi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/abhi/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
